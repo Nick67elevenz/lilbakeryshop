@@ -1,0 +1,139 @@
+/* ------------ GENERAL STYLES ------------ */
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #faf6ef;
+  color: #4b3025;
+  margin: 0;
+  padding: 0;
+}
+
+/* ------------ HEADER ------------ */
+
+header {
+  background-color: #ffffff;
+  text-align: center;
+  padding: 25px;
+  border-bottom: 3px solid #d6b477;
+}
+
+header h1 {
+  color: #5a3828;
+  font-size: 36px;
+  margin: 10px;
+}
+
+header p {
+  color: #9b7958;
+  font-size: 16px;
+}
+
+/* ------------ NAVIGATION ------------ */
+
+nav {
+  background-color: #5a3828;
+  text-align: center;
+  padding: 15px;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  font-size: 16px;
+  font-weight: bold;
+  margin: 15px;
+}
+
+/* ------------ MAIN CONTENT ------------ */
+
+main {
+  width: 90%;
+  margin: 25px auto;
+}
+
+section {
+  background-color: #ffffff;
+  padding: 25px;
+  margin-bottom: 25px;
+  border: 1px solid #eadfce;
+  border-radius: 12px;
+}
+
+h2 {
+  color: #6b4432;
+  font-size: 26px;
+  text-align: center;
+}
+
+h3 {
+  color: #8b6048;
+  font-size: 20px;
+}
+
+p {
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+/* ------------ HERO SECTION ------------ */
+
+.hero {
+  background-image: url("bakery-banner.png");
+  background-size: cover;
+  background-position: center;
+  height: 300px;
+  padding: 30px;
+  text-align: center;
+  border-radius: 12px;
+}
+
+.hero h2 {
+  color: white;
+  font-size: 32px;
+}
+
+.hero p {
+  color: white;
+  font-size: 18px;
+}
+
+/* ----------- PRODUCT CARDS ----------- */
+
+.product-card {
+  background-color: #fffaf3;
+  width: 90%;
+  padding: 15px;
+  margin: 20px auto;
+  border: 1px solid #eadfce;
+  border-radius: 12px;
+  text-align: center;
+}
+
+.product-card img {
+  width: 250px;
+  border-radius: 10px;
+}
+
+.product-card h3 {
+  color: #6b4432;
+}
+
+.price {
+  color: #a87832;
+  font-size: 18px;
+  font-weight: bold;
+}
+
+/* ----------- FOOTER ----------- */
+
+footer {
+  background-color: #5a3828;
+  color: white;
+  text-align: center;
+  padding: 25px;
+  margin-top: 30px;
+}
+
+footer p {
+  font-size: 14px;
+}
